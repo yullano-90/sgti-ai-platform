@@ -17,44 +17,22 @@
 
 #### DOCUMENTO DE ARQUITETURA E PESQUISA TECNOLÓGICA
 
-# SISMF AI PLATFORM
+# SGTI AI PLATFORM
 
-### INTELLIGENT RAILWAY SYSTEMS
+### INTELLIGENT IT MANAGEMENT SYSTEMS
 
-**From Railway Operations to Intelligent Railway Systems.**
+**From IT Operations to Intelligent IT Management.**
 
 Data Engineering • Generative AI • RAG • Reliable Data Pipelines • Python
 
 <br><br><br><br>
 
-<table align="center">
-<tr>
-<td align="center" width="50%">
-<a href="https://www.linkedin.com/in/yullano90/">
-<img src="https://avatars.githubusercontent.com/u/40738499?v=4" width="120" alt="Yullano Santos">
-<br>
-<strong>Yullano Santos</strong>
-</a>
-<br>
-<sub>AI Data Engineering</sub>
-</td>
-<td align="center" width="50%">
-<a href="https://br.linkedin.com/in/danieljr">
-<img src="https://media.licdn.com/dms/image/v2/D5603AQGfjYU5qYLUSA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1718293634985?e=1796860800&v=beta&t=nQVkWDKG0wjmBIcnVVKmYPObWv2LDGPgPxERKF35GCU" width="120" alt="Professor Daniel Lima">
-<br>
-<strong>Prof. Dr. Daniel Lima Gomes Jr.</strong>
-</a>
-<br>
-<sub>Departamento de Computação</sub>
-<br>
-<sub>Instituto Federal do Maranhão</sub>
-</td>
-</tr>
-</table>
+- **[Yullano Santos](https://www.linkedin.com/in/yullano90/)** • AI Data Engineering
+- **[Prof. Dr. Daniel Lima Gomes Jr.](https://br.linkedin.com/in/danieljr)** • Departamento de Computação • Instituto Federal do Maranhão
 
 <br><br><br>
 
-##### VERSÃO 0.0.1 • NOVEMBRO 2026
+##### VERSÃO 0.0.2 • DEZEMBRO 2026
 
 **SÃO LUÍS, MARANHÃO – BRASIL**
 
@@ -66,9 +44,9 @@ Data Engineering • Generative AI • RAG • Reliable Data Pipelines • Pytho
 
 ## Identificação do Projeto
 
-**Nome:** SISMF AI Platform
+**Nome:** SGTI AI Platform (Sistema de Gestão de Tecnologia da Informação)
 
-**Denominação:** Intelligent Railway Systems
+**Denominação:** Intelligent IT Management Systems
 
 **Natureza:** Projeto independente de pesquisa, desenvolvimento e experimentação tecnológica, base prática da monografia de graduação.
 
@@ -99,12 +77,13 @@ Prof. Dr. Daniel Lima Gomes Jr. • Departamento de Computação / IFMA
 | Release/Versão | Local | Data |
 |---|---|---|
 | v0.0.1 | São Luís - MA | Novembro de 2026 |
+| v0.0.2 | São Luís - MA | Dezembro de 2026 |
 
 ## Público-Alvo
 
-Este documento apresenta a proposta tecnológica, os objetivos, os fundamentos arquiteturais e as linhas de pesquisa do SISMF AI Platform.
+Este documento apresenta a proposta tecnológica, os objetivos, os fundamentos arquiteturais e as linhas de pesquisa do SGTI AI Platform.
 
-A iniciativa contempla estudos e experimentações em Engenharia de Dados e Inteligência Artificial, com o domínio ferroviário como contexto de aplicação.
+A iniciativa contempla estudos e experimentações em Engenharia de Dados e Inteligência Artificial, com a gestão de TI corporativa (incluindo data centers, software, hardware e documentação técnica) como contexto de aplicação.
 
 * * *
 
@@ -114,8 +93,8 @@ A iniciativa contempla estudos e experimentações em Engenharia de Dados e Inte
 2. OBJETIVOS DO PROJETO
 3. PILARES TECNOLÓGICOS
 4. ARQUITETURA CONCEITUAL
-5. CONTEXTO E CONHECIMENTO FERROVIÁRIO
-6. REFERÊNCIAS INTERNACIONAIS E ESCALABILIDADE
+5. CONTEXTO E CONHECIMENTO DE TI CORPORATIVA
+6. ADAPTABILIDADE E ESCALABILIDADE
 7. ENGENHARIA DE DADOS, QUALIDADE E CONFIABILIDADE
 8. TECNOLOGIAS E ECOSSISTEMAS
 9. ROADMAP
@@ -129,15 +108,15 @@ A iniciativa contempla estudos e experimentações em Engenharia de Dados e Inte
 
 ## Apresentação
 
-O **SISMF AI Platform** é uma iniciativa independente de pesquisa, desenvolvimento e experimentação tecnológica voltada à convergência entre **Engenharia de Dados** e **Inteligência Artificial** aplicada ao contexto ferroviário.
+O **SGTI AI Platform** é uma iniciativa independente de pesquisa, desenvolvimento e experimentação tecnológica voltada à convergência entre **Engenharia de Dados** e **Inteligência Artificial** aplicada à gestão de Tecnologia da Informação corporativa.
 
 A proposta é construir uma plataforma modular e escalável que recupere conhecimento com **RAG** sobre uma infraestrutura de dados **confiável, de qualidade e altamente disponível**.
 
 ## Motivação
 
-Ambientes ferroviários têm complexidade operacional, grande volume de documentos técnicos, gestão de ativos, manutenção, logística e muitos sistemas que precisam conversar entre si.
+Ambientes de TI corporativa têm grande complexidade: data centers, servidores, redes, softwares, licenças, chamados, incidentes, manuais de fabricantes, runbooks e muitos sistemas que precisam conversar entre si. Com a expansão da computação em nuvem e da IA, e o crescimento esperado de data centers no Brasil, esse volume de ativos e de documentação técnica tende a aumentar.
 
-Esse conhecimento costuma ficar espalhado e difícil de consultar. O projeto estuda como organizá-lo e torná-lo acessível por meio de pipelines de dados bem construídos e IA generativa, considerando não uma ferrovia específica, mas diferentes modelos de operação e infraestrutura.
+Esse conhecimento costuma ficar espalhado e difícil de consultar. O projeto estuda como organizá-lo e torná-lo acessível por meio de pipelines de dados bem construídos e IA generativa, considerando não uma organização específica, mas diferentes modelos de operação e infraestrutura de TI.
 
 * * *
 
@@ -145,7 +124,7 @@ Esse conhecimento costuma ficar espalhado e difícil de consultar. O projeto est
 
 ## Objetivo Geral
 
-Projetar, implementar e avaliar uma plataforma experimental de inteligência ferroviária, baseada em engenharia de dados e inteligência artificial, com capacidade de adaptação a diferentes contextos e operações ferroviárias.
+Projetar, implementar e avaliar uma plataforma experimental de inteligência para gestão de TI, baseada em engenharia de dados e inteligência artificial, com capacidade de adaptação a diferentes contextos e organizações.
 
 ## Objetivos Específicos
 
@@ -154,7 +133,7 @@ Projetar, implementar e avaliar uma plataforma experimental de inteligência fer
 - Implementar validação de qualidade, governança e catalogação de dados.
 - Experimentar mensageria e streaming (RabbitMQ e Apache Kafka) como espinha dorsal da ingestão.
 - Garantir confiabilidade e alta disponibilidade (replicação, failover, RPO/RTO).
-- Construir uma base de conhecimento especializada no domínio ferroviário.
+- Construir uma base de conhecimento especializada em TI corporativa (data centers, software, hardware e documentação técnica).
 - Implementar e avaliar soluções RAG, com embeddings e bancos de dados vetoriais.
 - Expor a plataforma por APIs em Python.
 - Implementar observabilidade de pipelines e de aplicações de IA.
@@ -237,7 +216,7 @@ A arquitetura integra fontes de dados, ingestão, plataforma de dados e camadas 
 
 ```mermaid
 flowchart TD
-    A["RAILWAY DATA SOURCES"]
+    A["IT DATA SOURCES"]
     B["MESSAGING (RabbitMQ / Kafka)"]
     C["INGESTION + QUALITY GATES"]
     D["DATA LAKEHOUSE (Bronze / Silver / Gold)"]
@@ -273,9 +252,9 @@ flowchart TD
 
 ## 3.4. Fontes de Dados
 
-- Documentos técnicos e publicações científicas.
-- Estudos de caso e documentações ferroviárias públicas.
-- Dados sintéticos de manutenção, ativos e materiais.
+- Documentação técnica pública (manuais de fabricantes, documentação de software de código aberto, RFCs e padrões abertos).
+- Publicações científicas e estudos de caso de TI e data centers.
+- Dados sintéticos de ativos de TI, chamados, incidentes, manutenção e capacidade.
 - Bases de conhecimento externas.
 
 ## 3.5. Mensageria
@@ -300,44 +279,38 @@ Segurança, governança, observabilidade e confiabilidade acompanham todas as ca
 
 * * *
 
-### CAPÍTULO IV - CONTEXTO E CONHECIMENTO FERROVIÁRIO
+### CAPÍTULO IV - CONTEXTO E CONHECIMENTO DE TI CORPORATIVA
 
 ## 4.1. Domínio de Aplicação
 
-O domínio ferroviário é o contexto de aplicação e experimentação:
+A TI corporativa é o contexto de aplicação e experimentação:
 
-- Gestão de materiais e suprimentos.
-- Manutenção ferroviária e gestão de ativos.
-- Monitoramento operacional.
-- Planejamento e logística.
-- Indicadores de desempenho.
-- Análise de eventos e ocorrências.
-- Gestão de informações técnicas.
+- Gestão de ativos de TI (hardware, software, licenças, telecomunicações).
+- Data centers: infraestrutura, capacidade, energia, refrigeração e disponibilidade.
+- Gestão de incidentes, problemas, mudanças e chamados.
+- Manutenção e ciclo de vida de equipamentos.
+- Monitoramento e observabilidade de serviços.
+- Indicadores de desempenho e de nível de serviço (SLA).
+- Gestão de documentação técnica, runbooks e manuais.
 
 ## 4.2. Construção da Base de Conhecimento
 
 A base de conhecimento reúne fontes públicas, acadêmicas e devidamente autorizadas:
 
 - Artigos científicos e publicações técnicas.
-- Estudos de caso e documentações ferroviárias.
-- Pesquisas sobre infraestrutura, operação, manutenção e logística.
-- Referências internacionais do setor.
+- Documentação pública de hardware, software e infraestrutura.
+- Estudos de caso sobre operação, manutenção e gestão de TI e de data centers.
+- Boas práticas e frameworks do setor, usados como referência conceitual, sem reprodução de material protegido.
 
 Esse material é processado pelos pipelines de engenharia de dados e serve de fonte para o RAG.
 
 * * *
 
-### CAPÍTULO V - REFERÊNCIAS INTERNACIONAIS E ESCALABILIDADE
+### CAPÍTULO V - ADAPTABILIDADE E ESCALABILIDADE
 
-## 5.1. Ferrovia Transiberiana como Referência de Pesquisa
+## 5.1. Arquitetura Orientada à Adaptabilidade
 
-Uma das principais referências de pesquisa é a **Ferrovia Transiberiana**, reconhecida como a maior linha ferroviária contínua do mundo, com aproximadamente 9.288 km entre Moscou e Vladivostok.
-
-A escolha está ligada à ambição arquitetural do projeto: estudar infraestrutura, logística, operação, manutenção e gestão em grande escala.
-
-## 5.2. Arquitetura Orientada à Adaptabilidade
-
-A plataforma não deve ficar presa a uma única ferrovia ou modelo operacional. Princípios adotados:
+A plataforma não deve ficar presa a uma única organização, tecnologia ou modelo operacional. Princípios adotados:
 
 - Arquitetura modular e baixo acoplamento.
 - Parametrização de regras e processos.
@@ -345,11 +318,11 @@ A plataforma não deve ficar presa a uma única ferrovia ou modelo operacional. 
 - Separação entre regras de negócio e infraestrutura.
 - Escalabilidade de processamento e armazenamento.
 
-**O princípio central é projetar considerando diferentes realidades ferroviárias desde a concepção da arquitetura.**
+**O princípio central é projetar considerando diferentes realidades de TI desde a concepção da arquitetura.**
 
-## 5.3. Escopo da Referência Internacional
+## 5.2. Escopo
 
-A Transiberiana é referência de pesquisa. Não há integração operacional prevista com essa ferrovia.
+O projeto trabalha com dados públicos, sintéticos ou autorizados. Não há integração operacional prevista com ambientes de produção de qualquer organização.
 
 * * *
 
@@ -424,11 +397,11 @@ Os ecossistemas abaixo são candidatos para estudo e experimentação. A escolha
 
 ### CAPÍTULO IX - RESULTADOS ESPERADOS
 
-1. Arquitetura de referência para plataformas de dados e IA no contexto ferroviário.
+1. Arquitetura de referência para plataformas de dados e IA no contexto da gestão de TI corporativa.
 2. Pipelines de Engenharia de Dados com quality gates.
 3. Data Lakehouse organizado em Medalhão.
 4. Comparação medida entre RabbitMQ e Kafka na ingestão.
-5. Base de conhecimento especializada no domínio ferroviário.
+5. Base de conhecimento especializada em TI corporativa.
 6. Solução RAG avaliada (baseline versus melhorias).
 7. Testes de alta disponibilidade e recuperação documentados.
 8. Documentação técnica e arquitetural reproduzível.
@@ -437,15 +410,13 @@ Os ecossistemas abaixo são candidatos para estudo e experimentação. A escolha
 
 ### CAPÍTULO X - NATUREZA E INDEPENDÊNCIA DO PROJETO
 
-O SISMF AI Platform é uma iniciativa independente, de caráter educacional, experimental e tecnológico.
+O SGTI AI Platform é uma iniciativa independente, de caráter educacional, experimental e tecnológico.
 
-O projeto não representa uma plataforma oficial de qualquer empresa, instituição ou organização ferroviária, nem constitui uma continuação institucional de sistemas corporativos anteriormente desenvolvidos.
+O projeto não representa uma plataforma oficial de qualquer empresa, instituição ou organização, nem constitui uma continuação institucional de sistemas corporativos anteriormente desenvolvidos.
 
 Seu desenvolvimento deverá utilizar exclusivamente código original, dados públicos, sintéticos ou devidamente autorizados e tecnologias utilizadas conforme suas respectivas licenças.
 
 Não serão incorporados códigos proprietários, documentos internos, credenciais, informações confidenciais ou ativos intelectuais de ambientes corporativos anteriores sem autorização expressa dos respectivos titulares.
-
-A utilização da denominação SISMF deverá respeitar os direitos de propriedade intelectual e eventuais direitos de terceiros relacionados ao nome.
 
 ## 10.1. Referência Acadêmica
 
@@ -459,17 +430,17 @@ A utilização de nomes e imagens deverá respeitar as autorizações e os direi
 
 ### CONSIDERAÇÕES FINAIS
 
-O SISMF AI Platform propõe explorar a convergência entre Engenharia de Dados e Inteligência Artificial para investigar soluções aplicadas a ambientes ferroviários, com foco em dados confiáveis, recuperação de conhecimento com RAG e arquitetura modular.
+O SGTI AI Platform propõe explorar a convergência entre Engenharia de Dados e Inteligência Artificial para investigar soluções aplicadas à gestão de TI corporativa, incluindo data centers, software, hardware e documentação técnica, com foco em dados confiáveis, recuperação de conhecimento com RAG e arquitetura modular.
 
-**From Railway Operations to Intelligent Railway Systems.**
+**From IT Operations to Intelligent IT Management.**
 
 * * *
 
 <div align="center">
 
-**SISMF AI PLATFORM**
+**SGTI AI PLATFORM**
 
-**INTELLIGENT RAILWAY SYSTEMS**
+**INTELLIGENT IT MANAGEMENT SYSTEMS**
 
 Data Engineering • Generative AI • RAG • Python
 

@@ -1,4 +1,4 @@
-# SISMF AI Platform: Recuperação de Informação com RAG sobre uma Infraestrutura de Engenharia de Dados Confiável no Contexto Ferroviário
+# SGTI AI Platform: Recuperação de Informação com RAG sobre uma Infraestrutura de Engenharia de Dados Confiável no Contexto da Gestão de TI Corporativa
 
 **Autor:** Yullano Santos
 **Curso:** Bacharelado em Sistemas de Informação, IFMA
@@ -13,7 +13,7 @@
 
 *(Escrever por último: contexto, problema, método, resultados e conclusão, em 150 a 250 palavras.)*
 
-**Palavras-chave:** engenharia de dados; RAG; recuperação de informação; data lakehouse; confiabilidade; domínio ferroviário.
+**Palavras-chave:** engenharia de dados; RAG; recuperação de informação; data lakehouse; confiabilidade; gestão de TI corporativa; data centers.
 
 ---
 
@@ -21,7 +21,7 @@
 
 ### 1.1 Contexto
 
-Organizações ferroviárias acumulam conhecimento em documentos técnicos, registros de manutenção, dados de ativos e sistemas operacionais diversos. Esse conhecimento é difícil de consultar de forma rápida e confiável. Modelos de linguagem ajudam, mas sozinhos respondem sem base nos dados da organização e podem gerar informação incorreta.
+Organizações de TI acumulam conhecimento em manuais de fabricantes, documentação de software, runbooks, registros de chamados e incidentes, inventários de ativos e sistemas operacionais diversos, incluindo a operação de data centers. Esse conhecimento é difícil de consultar de forma rápida e confiável. Modelos de linguagem ajudam, mas sozinhos respondem sem base nos dados da organização e podem gerar informação incorreta.
 
 O RAG (Retrieval-Augmented Generation) reduz esse problema ao recuperar trechos relevantes da base de conhecimento antes de gerar a resposta. A qualidade do resultado, porém, depende diretamente da qualidade, da rastreabilidade e da disponibilidade dos dados que alimentam o índice. É aí que a Engenharia de Dados entra.
 
@@ -32,14 +32,14 @@ Como construir e avaliar uma plataforma RAG em que a confiabilidade da camada de
 ### 1.3 Justificativa
 
 - A maior parte do material sobre RAG foca no modelo. Este trabalho foca na infraestrutura de dados que o sustenta.
-- O domínio ferroviário oferece um contexto realista de documentos técnicos, manutenção e logística.
+- A gestão de TI corporativa, incluindo data centers, software, hardware e documentação, oferece um contexto realista e amplo de documentos técnicos, ativos e incidentes, em um setor em expansão no Brasil.
 - O resultado é um projeto aberto e reproduzível, útil como material de estudo.
 
 ### 1.4 Delimitação do escopo
 
 **Dentro do escopo:** ingestão, mensageria, Data Lakehouse (Medalhão), qualidade de dados, embeddings, banco vetorial, RAG, avaliação, alta disponibilidade e observabilidade, tudo em Python.
 
-**Fora do escopo:** sistemas agênticos (trabalho futuro) e integração operacional com qualquer ferrovia real.
+**Fora do escopo:** sistemas agênticos (trabalho futuro) e integração operacional com ambientes de produção de qualquer organização real.
 
 ### 1.5 Estrutura do trabalho
 
@@ -51,13 +51,13 @@ Como construir e avaliar uma plataforma RAG em que a confiabilidade da camada de
 
 ### 2.1 Objetivo geral
 
-Projetar, implementar e avaliar uma plataforma RAG em Python, apoiada por uma infraestrutura de engenharia de dados confiável, aplicada a uma base de conhecimento do domínio ferroviário.
+Projetar, implementar e avaliar uma plataforma RAG em Python, apoiada por uma infraestrutura de engenharia de dados confiável, aplicada a uma base de conhecimento de TI corporativa.
 
 ### 2.2 Objetivos específicos
 
 1. Definir a arquitetura em camadas (L0 a L3) e o design modular da plataforma.
 2. Implementar a ingestão com mensageria (RabbitMQ e Kafka) e quality gates sobre a Arquitetura Medalhão.
-3. Construir a base de conhecimento ferroviária a partir de fontes públicas, acadêmicas e sintéticas.
+3. Construir a base de conhecimento de TI corporativa a partir de fontes públicas, acadêmicas e sintéticas.
 4. Implementar o pipeline RAG (embeddings, banco vetorial, recuperação e geração com citação de fonte).
 5. Avaliar o sistema comparando um baseline com melhorias incrementais.
 6. Comparar RabbitMQ e Kafka como espinha dorsal da ingestão.
@@ -106,7 +106,7 @@ Pesquisa aplicada com desenvolvimento de artefato e avaliação experimental.
 Construir primeiro um baseline simples e ponta a ponta, e então aplicar melhorias uma a uma, medindo o efeito de cada uma contra o baseline.
 
 ### 4.3 Corpus
-Documentos técnicos e científicos ferroviários de fontes públicas, acadêmicas ou autorizadas, mais dados sintéticos de manutenção, ativos e materiais. O recorte exato do corpus (quantidade, idioma, fontes) será fechado antes da fase de avaliação.
+Documentação técnica pública (hardware, software, infraestrutura e data centers) e publicações científicas, de fontes públicas, acadêmicas ou autorizadas, mais dados sintéticos de ativos de TI, chamados, incidentes e manutenção. O recorte exato do corpus (quantidade, idioma, fontes) será fechado antes da fase de avaliação.
 
 ### 4.4 Arquitetura e ferramentas
 Camadas L0 a L3, design em módulos independentes e distribuição via Docker Compose. Ferramentas candidatas: Python, RabbitMQ, Kafka, Spark, MinIO, Delta Lake ou Iceberg, FastAPI. Banco vetorial e orquestrador a definir.
@@ -160,7 +160,7 @@ API em Python, interface e dashboard de observabilidade.
 
 ### 7.1 Contribuições
 ### 7.2 Trabalhos futuros
-Sistemas agênticos sobre a base consolidada, ampliação do corpus e novos cenários ferroviários.
+Sistemas agênticos sobre a base consolidada, ampliação do corpus e novos cenários de TI e data centers.
 
 ---
 
@@ -196,3 +196,4 @@ Sistemas agênticos sobre a base consolidada, ampliação do corpus e novos cen�
 - [ ] Alinhar métricas e experimentos com o orientador
 - [ ] Preencher cronograma com datas reais
 - [ ] Levantar referências
+- [ ] Citar fontes sobre o crescimento de data centers no Brasil (por exemplo, Redata e relatórios de mercado) na justificativa
