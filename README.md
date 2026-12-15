@@ -35,6 +35,8 @@ Data Engineering • Generative AI • RAG • Reliable Data Pipelines • Pytho
 
 <br><br>
 
+<img src="https://avatars.githubusercontent.com/u/166453436?v=4" width="120" alt="Yullano Santos">
+<br>
 <a href="https://www.linkedin.com/in/yullano90/"><strong>Yullano Santos</strong></a>
 <br>
 <sub>Acadêmico</sub>
@@ -77,7 +79,7 @@ Data Engineering • Generative AI • RAG • Reliable Data Pipelines • Pytho
 
 Yullano Santos • AI Data Engineering
 
-**Referência acadêmica:**
+**Professor orientador:**
 
 Prof. Dr. Daniel Lima Gomes Jr. • Departamento de Computação / IFMA
 
@@ -429,9 +431,9 @@ Não serão incorporados códigos proprietários, documentos internos, credencia
 
 ## 10.1. Referência Acadêmica
 
-A identificação de perfis acadêmicos e institucionais neste documento possui caráter informativo e de contextualização acadêmica.
+O Prof. Dr. Daniel Lima Gomes Jr. acompanha este trabalho como professor orientador (orientação técnica da monografia).
 
-Sua apresentação não implica, por si só, orientação formal, coautoria, supervisão, participação institucional ou vínculo oficial com o desenvolvimento do projeto.
+A citação de seu nome e imagem tem caráter informativo e de contextualização acadêmica. Ela não implica coautoria nem responsabilidade institucional pelo conteúdo, pelas decisões técnicas ou por eventuais erros do projeto, e não caracteriza vínculo oficial entre o projeto e o Instituto Federal do Maranhão.
 
 A utilização de nomes e imagens deverá respeitar as autorizações e os direitos aplicáveis.
 
