@@ -27,8 +27,17 @@ Data Engineering • Generative AI • RAG • Reliable Data Pipelines • Pytho
 
 <br><br><br><br>
 
-- **[Yullano Santos](https://www.linkedin.com/in/yullano90/)** • AI Data Engineering
-- **[Prof. Dr. Daniel Lima Gomes Jr.](https://br.linkedin.com/in/danieljr)** • Professor orientador
+<img src="assets/daniel-lima.jpg" width="120" alt="Prof. Dr. Daniel Lima Gomes Jr.">
+<br>
+<a href="https://br.linkedin.com/in/danieljr"><strong>Prof. Dr. Daniel Lima Gomes Jr.</strong></a>
+<br>
+<sub>Professor orientador</sub>
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/yullano90/"><strong>Yullano Santos</strong></a>
+<br>
+<sub>Acadêmico</sub>
 
 <br><br><br>
 
