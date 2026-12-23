@@ -125,9 +125,9 @@ A proposta é construir uma plataforma modular e escalável que recupere conheci
 
 ## Motivação
 
-Ambientes de TI corporativa têm grande complexidade: data centers, servidores, redes, softwares, licenças, chamados, incidentes, manuais de fabricantes, runbooks e muitos sistemas que precisam conversar entre si. Com a expansão da computação em nuvem e da IA, e o crescimento esperado de data centers no Brasil, esse volume de ativos e de documentação técnica tende a aumentar.
+Ambientes de TI corporativa têm grande complexidade: data centers, servidores, redes, softwares, contratos, licenças, chamados, incidentes, manuais de fabricantes, runbooks e muitos sistemas que precisam conversar entre si. Com a expansão da computação em nuvem e da IA, e com o crescimento esperado de data centers no Brasil após o Redata, sancionado em 2026, esse volume de ativos e de documentação técnica tende a aumentar.
 
-Esse conhecimento costuma ficar espalhado e difícil de consultar. O projeto estuda como organizá-lo e torná-lo acessível por meio de pipelines de dados bem construídos e IA generativa, considerando não uma organização específica, mas diferentes modelos de operação e infraestrutura de TI.
+A vivência do autor na gestão de equipes de infraestrutura de TI na Prefeitura de São Luís e no desenvolvimento de sistemas na Vale mostrou, na prática, como o conhecimento sobre equipamentos, processos e documentos tende a ficar espalhado e difícil de encontrar. O projeto estuda como organizá-lo e torná-lo acessível por meio de pipelines de dados bem construídos e IA generativa, considerando não uma organização específica, mas diferentes modelos de operação e infraestrutura de TI, em organizações públicas e privadas, com recursos robustos ou limitados.
 
 * * *
 
