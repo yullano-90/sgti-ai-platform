@@ -125,9 +125,11 @@ A proposta é construir uma plataforma modular e escalável que recupere conheci
 
 ## Motivação
 
-Ambientes de TI corporativa têm grande complexidade: data centers, servidores, redes, softwares, contratos, licenças, chamados, incidentes, manuais de fabricantes, runbooks e muitos sistemas que precisam conversar entre si. Com a expansão da computação em nuvem e da IA, e com o crescimento esperado de data centers no Brasil após o Redata, sancionado em 2026, esse volume de ativos e de documentação técnica tende a aumentar.
+Ambientes de TI corporativa têm grande complexidade: data centers, servidores, redes, softwares, contratos, licenças, chamados, incidentes, manuais de fabricantes, runbooks e muitos sistemas que precisam conversar entre si. Com a expansão da computação em nuvem e da IA, e com o crescimento esperado de data centers no Brasil após o Redata[^redata], sancionado em 2026, esse volume de ativos e de documentação técnica tende a aumentar.
 
 A vivência do autor na gestão de equipes de infraestrutura de TI na Prefeitura de São Luís e no desenvolvimento de sistemas na Vale mostrou, na prática, como o conhecimento sobre equipamentos, processos e documentos tende a ficar espalhado e difícil de encontrar. O projeto estuda como organizá-lo e torná-lo acessível por meio de pipelines de dados bem construídos e IA generativa, considerando não uma organização específica, mas diferentes modelos de operação e infraestrutura de TI, em organizações públicas e privadas, com recursos robustos ou limitados.
+
+[^redata]: Regime Especial de Tributação para Serviços de Datacenter (Redata), instituído pela Lei nº 15.504, de 15 de setembro de 2026, que prevê incentivos fiscais para a instalação, modernização e ampliação de data centers no Brasil. Fontes: BRASIL. Ministério da Fazenda. *Regime Especial de Tributação para Serviços de Datacenter é sancionado*. Brasília, 16 set. 2026. Disponível em: <https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado>. BRASIL. Câmara dos Deputados. *Nova lei cria incentivo fiscal para instalação de datacenters no Brasil*. Disponível em: <https://www.camara.leg.br/noticias/1304932-nova-lei-cria-incentivo-fiscal-para-instalacao-de-datacenters-no-brasil>. Acesso em: 22 dez. 2026.
 
 * * *
 
